@@ -8,3 +8,4 @@
 * puede visualizar un detalles de un juego 
 * puede ver sus compras 
 * puede cerrar sesion 
+* puede eliminar su usuario
