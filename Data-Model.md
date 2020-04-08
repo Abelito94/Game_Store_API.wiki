@@ -7,7 +7,7 @@
 | name            | STRING     | yes
 | email           | STRING     | yes
 | password        | STRING     | yes
-| phone           | NUMBER     | yes
+| phone           | STRING     | yes
 | games           | [GAME]     | no
 | shopping_record | [SHOPPING_RECORD] | no
 
