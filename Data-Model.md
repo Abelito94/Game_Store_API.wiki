@@ -9,7 +9,7 @@
 | password        | STRING     | yes
 | phone           | STRING     | yes
 | games           | [GAME]     | no
-| shopping_records | [SHOPPING_RECORD] | no
+| transactions    | [transaction] | no
 
 ### GAME Model
 | ATTRIBUTE       | TYPE       | REQUIRED
@@ -23,7 +23,7 @@
 | photo_url       | STRING     | yes
 | description     | STRING     | yes
 
-### SHOPPING_RECORD Model
+### TRANSACTIONS Model
 
 | ATTRIBUTE       | TYPE        | DEFAULT
 |-----------------|-------------| ------
