@@ -9,7 +9,7 @@
 | password        | STRING     | yes
 | phone           | STRING     | yes
 | games           | [GAME]     | no
-| shopping_record | [SHOPPING_RECORD] | no
+| shopping_records | [SHOPPING_RECORD] | no
 
 ### GAME Model
 | ATTRIBUTE       | TYPE       | REQUIRED
